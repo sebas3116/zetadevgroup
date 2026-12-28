@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sebas3116.github.io/zetadevgroup/sitemap.xml
